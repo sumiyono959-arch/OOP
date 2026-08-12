@@ -1,0 +1,22 @@
+#1. Membuat Class (Cetakan)
+class Mobil:
+#Atribut dan Konstruktor untuk inisialisasi data 
+def_init_(self,merk,warna): 
+self.merk : merk 
+self.warna : warna 
+
+
+#Menthod (perilaku/Fungsi)
+def klakson (self) : 
+print (F"mobil {self.merk} berbu 
+
+#2. Membuat object (Wujud Nyata) dari 
+Mobil_1 :Mobil ("Toyota","Merah")
+Mobil_2 :Mobil ("Honda","Hitam")
+
+
+#3.Mengakses atribut dan memanggil me 
+print (mobil_1.merk)#output : Toyota 
+print (mobil_2.warna)#output :Hitam 
+
+mobil_1.klakson #output :Mobil To 
